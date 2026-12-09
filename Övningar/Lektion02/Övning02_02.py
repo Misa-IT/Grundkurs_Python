@@ -1,17 +1,11 @@
-# Några fel i dessa kodrader gör att programmet inte fungerar, rätta felen
-#   så att vi får resultaten 110 och 5555 när programmet körs.
+a: int = 52
+x: int = 48
 
-# Denna övning är väldigt lik en övning från förra veckan men nu finns det
-#   en ny regel ni måste följa:
-# Alla rader med 55 eller "55" ska vara oförändrade och det ska inte läggas
-#   till fler rader.
+# Raderna här under får programmet att krascha, rätta till dem så att de gör
+#   rätt sak (vi vill få ut tre rader; en med 52, en med 48 och en med 100).
 
-my_variable = 55
-my_second_variable = "55"
+# Att skriva print(52), print(48) och print(100) är inte rätt svar.
 
-print(my_variable + my_second_variable)
-
-my_third_variable = 55
-my_fourth_variable = "55"
-
-print(my_third_variable + my_fourth_variable)
+print(A)
+print(X)
+print(A+X)

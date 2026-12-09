@@ -1,18 +1,11 @@
-# Detta program kraschar. Rätta till koden så att den fungerar och att vi
-#   får ut rätt resultat från programmet när det körs.
-
-# Notera: Du ska alltså INTE ändra på raderna med "print" för att få ut rätt
-#   resultat. Raderna med text är till för att visa om du har gjort rätt.
-
-my_list = 2, 3, 4
-my_second_list = [5, 6, 7, 8]
-new_list = my_list + my_second_list
+# Koden nedan tar bort en etta ur samlingen, rätta till koden så att
+#   programmet skriver ut [1, 2, 1] när det körs.
+# Notera: Raden med print ska INTE ändras och det ska inte läggas till fler
+#   rader.
 
 
-# Nedanstående rader ska INTE ändras på
+# Förklara i en kommentar på nästa rad varför dubbletten togs bort:
+#
 
-
-print("På nästa rad ska det stå <class 'list'> när programmet körs:")
-print(type(new_list))
-print("På nästa rad ska det stå [2, 3, 4, 5, 6, 7, 8] när programmet körs:")
-print(new_list)
+my_list = {1, 2, 1}
+print(my_list)

@@ -1,12 +1,9 @@
-# Något i denna kodrad gör att programmet inte fungerar,
-#   rätta felet så att vi får resultat på raden under när programmet körs.
-# Hello World1234
+# Komplettera koden så att summan av 5 + 10 skrivs ut med hjälp av variabler.
+# Det behövs inte fler rader kod än de som redan är förberedda nedan.
+#
+# Svaret som ska skrivas ut är alltså 15 men att skriva print(15) eller
+#   print("15") är inte rätt svar.
 
-# Att ändra till print("Hello World1234") är inte rätt svar.
-# Att ändra till print("Hello World" + "1234") är inte rätt svar.
-# Att ändra till print("Hello World" "1234") är inte rätt svar.
-
-# Denna övning är nästan identisk med en övning från förra veckan, men denna
-#   vecka ska ni använd er av vad som ni fått lära er under lektion02.
-
-print("Hello World" + 1234)
+=
+y: int = 10
+print()

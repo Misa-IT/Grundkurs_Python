@@ -3,47 +3,29 @@ Läsordning för Lektion 05
 
 Följ filerna i den här ordningen:
 
-1. Exempel05_01.py
-   Läs och kör det första exemplet med en while-loop.
+1. Exempel05_01_Elif.txt
+   Läs om elif och hur flervalsbeslut fungerar.
 
-2. Exempel05_02.py
-   Kombinera en while-loop med villkor och flera indenteringsnivåer.
+2. Exempel05_02_Elif.py
+   Läs och kör exemplet med flera elif-grenar.
 
-3. Exempel05_03_crappybird.py
-   Läs och kör ett tillämpat exempel med while, input och villkor.
+3. Exempel05_03_Hattkanter.py
+   Läs det korta beslutsexemplet med ett färdigt värde.
 
-4. Exempel05_04.py
-   Läs och kör det första exemplet med for-loopar.
+4. Exempel05_04_Hattk.py
+   Läs och kör versionen där användaren anger värdet.
 
-5. Exempel05_05.py
-   Se hur en for-loop kan använda en ackumulator.
+5. Exempel05_05_cafe0.py
+   Läs det tillämpade caféexemplet med variabler, villkor och elif.
 
-6. Exempel05_06.py
-   Jämför en while-loop och en for-loop som gör samma arbete.
+6. Exempel05_06_Loopar.txt eller Exempel05_06_Loopar-formaterad.md
+   Filerna har samma innehåll i två olika format. Läs en av dem för att
+   lära dig om grundläggande loop-begrepp, nomenklatur och skillnaden
+   mellan while och for.
 
-7. Exempel05_07_hurra.txt
-   Läs jämförelsen mellan en algoritm och olika implementationer.
-   Fokusera på den första Python-versionen. Versionen med funktioner är
-   en förhandsvisning av Lektion 7 och är inte ett krav ännu.
+7. Exempel05_07_potatis.txt
+   Läs pseudokoden som stegvis visar varför loopar behövs.
 
-8. Exempel05_08_Hurra_kod.py
-   Läs och kör kursversionen med villkor och en for-loop.
-
-9. Exempel05_09_Loops_for_paus.py
-   Försök skriva loopen själv innan du öppnar lösningen.
-
-10. Exempel05_10_Loops_for_paus_exempel.py
-    Läs lösningsförslagen efter ditt eget försök.
-
-11. Exempel05_11.py
-    Läs och kör exemplen med break och continue.
-
-12. Exempel05_12.py
-    Läs och kör exemplet med nästlade loopar.
-
-13. Exempel05_13.py
-    Se hur en loop behandlar data och bygger en ny lista med .append().
-
-14. Exempel05_14_dryck.py
-    Frivillig fördjupning. Fokusera på den vanliga loopversionen i
-    kommentarerna. Walrusoperatorn är inte ett krav i kursen.
+8. Exempel05_08_potatis_pa_tavlan.txt
+   Jämför pseudokoden med konceptuella while- och for-loopar.
+   Filen visar jämförelser med True och False för att göra logiken tydlig.

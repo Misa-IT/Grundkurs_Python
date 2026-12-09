@@ -1,22 +1,34 @@
-# Den här koden kör oändligt.
-# Rätta till den så att det inte längre händer.
+# Denna övning finns även i en variant med mycket mindre text och har siffror i listorna istället
+#   för strängar. Den filen heter "Övning07_04_siffror.py".
+# Ni behöver enbart göra en av dessa.
 
-# MEN programmets funktionalitet ska inte ändras!
-# D.v.s:
-# Loopen ska vara kvar.
-# Specifikt raden "while my_int < amount:" ska INTE ändras.
-# Funktionen ska fortfarande skriva ut ett värde och returnera my_inner_int + 1.
+# Lägg till listan my_first_list till listan som ligger i my_second_list genom
+#   att använda er av vad vi gått igenom på Lektion07.
+# my_first_list ska ligga efter den str som ligger där i.
 
-# Tips: Här har man nytta av att använda sig av typannotationer.
-#   Tänk på om funktionen ska returnera ett värde eller inte och
-#       i så fall vilken typ den ska returnera.
+# Att flytta listan manuellt är inte rätt svar, övningen handlar om att
+#   ändra på samlingar genom att skriva kod.
+# Använd helst metoder istället för att skapa en ny lista.
 
-def print_and_increment(my_inner_int: int):
-    print(my_inner_int)
-    return my_inner_int + 1
+# Resultatet som ska skrivas ut är (ert resultat kommer inte ha radbyten på samma
+#   ställen, det är inte viktigt):
+# ['Det här är den yttre listan!',
+# ['Efter den här strängen ska my_first_list läggas till.', ['Listor kan ligga i listor.',
+# ['Man kan till och med ha listor i listor som ligger i listor', ['Spännande, va?']]]],
+# 'Nästlade listor kan vara krångliga ibland.']
+
+# OBS!
+# OBS! Notera exakt var parenteserna ligger i det förväntade resultatet. OBS!
+# OBS!
+
+my_first_list: list = ["Listor kan ligga i listor.", ["Man kan till och med ha listor i listor som "
+                                                 "ligger i listor",
+                                                ["Spännande, va?"]]]
+
+my_second_list: list = ["Det här är den yttre listan!", ["Efter den här strängen ska my_first_list "
+                                                    "läggas till."],
+                  "Nästlade listor kan vara krångliga ibland."]
+# Ovanstående rader ska INTE ändras.
 
 
-amount: int = int(input("Hur många gånger ska jag köra? "))
-my_int: int = 0
-while my_int < amount:
-    print_and_increment(my_int)
+print(my_second_list)

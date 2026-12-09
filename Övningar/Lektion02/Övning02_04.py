@@ -1,11 +1,19 @@
-a: int = 52
-x: int = 48
+# Lägg till typannoteringar för variablerna.
+# Programmet ska fortfarande skriva ut samma fyra rader.
+# Typannoteringarna konverterar inte värden och kontrolleras inte när programmet körs.
 
-# Raderna här under får programmet att krascha, rätta till dem så att de gör
-#   rätt sak (vi vill få ut tre rader; en med 52, en med 48 och en med 100).
+user_name = "Alex"
+age = 25
+temperature = 21.5
+is_ready = True
 
-# Att skriva print(52), print(48) och print(100) är inte rätt svar.
+print(user_name)
+print(age)
+print(temperature)
+print(is_ready)
 
-print(A)
-print(X)
-print(A+X)
+# Förväntat resultat:
+# Alex
+# 25
+# 21.5
+# True

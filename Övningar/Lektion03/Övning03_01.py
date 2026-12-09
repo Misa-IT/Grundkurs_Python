@@ -1,18 +1,12 @@
-# Denna övning är identisk till den som gjordes under lektionen. Lämnade du in
-#   den då så behöver du inte göra det igen.
+# Något i denna kodrad gör att programmet inte fungerar,
+#   rätta felet så att vi får resultat på raden under när programmet körs.
+# Hello World1234
 
-# Lägg till en IF-sats så att greeting inte ÄNDRAS så länge
-#   we_want_to_mess_with_greeting är False.
+# Att ändra till print("Hello World1234") är inte rätt svar.
+# Att ändra till print("Hello World" + "1234") är inte rätt svar.
+# Att ändra till print("Hello World" "1234") är inte rätt svar.
 
-# Uppgiften är att använda en if-sats.
+# Denna övning är nästan identisk med en övning från Lektion 01. I Lektion 03
+#   ska ni använda det ni har lärt er om att omvandla tal till text.
 
-# Att ta bort en av definitionerna helt är inte rätt svar.
-
-we_want_to_mess_with_greeting: bool = False
-greeting: str = "Hej och tack! Jag blev inte borttagen!"
-
-greeting: str = "Ånej! Jag blev ändrad!"
-
-print(greeting)
-
-
+print("Hello World" + 1234)

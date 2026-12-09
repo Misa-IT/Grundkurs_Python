@@ -9,11 +9,13 @@
 #
 #  Koncepten som används här kommer vi att gå igenom steg för steg under kursen:
 #    - Variabler och datatyper      (Lektion 02)
-#    - if/elif/else                 (Lektion 03)
-#    - Loopar (while, for)          (Lektion 04)
-#    - Funktioner                   (Lektion 06)
-#    - Dictionaries                 (Lektion 08)
-#    - Klasser                      (Lektion 08)
+#    - input() och omvandling       (Lektion 03)
+#    - if/else                      (Lektion 04)
+#    - elif                         (Lektion 05)
+#    - Loopar (while, for)          (Lektion 05–06)
+#    - Funktioner                   (Lektion 08)
+#    - Dictionaries (mer övning)    (Lektion 07)
+#    - Klasser                      (Lektion 10)
 #
 #  Kör programmet och testa att beställa kaffe! ☕
 # ==================================================================================

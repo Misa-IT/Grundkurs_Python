@@ -1,0 +1,54 @@
+Läsordning för Lektion 10
+=========================
+
+Följ filerna i den här ordningen:
+
+1. Exempel10_01_Klasser_och_objekt.txt eller Exempel10_01_Klasser_och_objekt-formaterad.md
+   Filerna har samma innehåll i två olika format. Läs en av dem.
+
+2. Exempel10_02.py
+   Läs det första exemplet med en klass, attribut och instanser.
+
+3. Exempel10_03.py
+   Jämför klassvariabler och instansvariabler.
+
+4. Exempel10_04.py
+   Läs om __init__(), self, instansvariabler och metoder.
+
+5. Exempel10_05_Extra.py
+   Frivillig fördjupning om föränderliga klass- och instansvariabler.
+
+6. Exempel10_06.py
+   Läs det första exemplet med arv och polymorfism.
+
+7. Exempel10_07.py
+   Fortsätt med objekt, arv och frivilliga argument.
+
+8. Exempel10_08_Pausövning10_01.py
+   Försök själv utöka klasserna och skapa nya objekt.
+
+9. Exempel10_09_cafe1.py
+   Börja jämförelsen av caféprogrammets olika versioner.
+
+10. Exempel10_10_cafe2.py
+    Jämför versionen som använder parallella listor.
+
+11. Exempel10_11_cafe3.py
+    Jämför versionen som använder dictionaries och ett set.
+
+12. Exempel10_12_cafe4.py
+    Läs slutversionen med klasser och samarbetande objekt.
+
+13. Exempel10_13.py
+    Frivillig, avancerad demonstration av specialmetoder.
+
+14. Exempel10_14.py
+    Frivillig fortsättning på specialmetoder och felkontroller.
+
+Stödfiler som inte ingår i grundkursen:
+
+- test_cafe.py
+- test_cafe4.py
+
+Testfilerna används bara för att kontrollera caféprogrammen. Du behöver inte
+läsa, ändra eller köra dem i grundkursen.

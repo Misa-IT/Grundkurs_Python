@@ -1,16 +1,18 @@
-# Skriv färdigt programmet så att det skriver ut namnet på den månad som
-#   representeras av den inskrivna siffran.
-# Programmet ska också säga åt användaren att skriva in ett giltigt tal
-#   nästa gång OM användaren skriver in något som är utanför önskat
-#   spann på 1 till 12.
+# Denna övning är identisk till den som gjordes under lektionen. Lämnade du in
+#   den då så behöver du inte göra det igen.
 
-# Om det känns för jobbigt, omständligt eller tidskrävande att skriva
-#   alternativ för alla tolv månader så räcker det med att ni skriver kod för
-#   månaderna 1-6.
+# Lägg till en IF-sats så att greeting inte ÄNDRAS så länge
+#   we_want_to_mess_with_greeting är False.
 
-month: int = int(input("Skriv in en siffra mellan 1 och 12: "))
-if month == 1:
-    print("Januari")
+# Uppgiften är att använda en if-sats.
+
+# Att ta bort en av definitionerna helt är inte rätt svar.
+
+we_want_to_mess_with_greeting: bool = False
+greeting: str = "Hej och tack! Jag blev inte borttagen!"
+
+greeting: str = "Ånej! Jag blev ändrad!"
+
+print(greeting)
 
 
-print("Vänligen skriv in en giltig siffra nästa gång.")

@@ -1,9 +1,19 @@
-# Komplettera koden så att summan av 5 + 10 skrivs ut med hjälp av variabler.
-# Det behövs inte fler rader kod än de som redan är förberedda nedan.
-#
-# Svaret som ska skrivas ut är alltså 15 men att skriva print(15) eller
-#   print("15") är inte rätt svar.
+# Detta program kraschar. Rätta till koden så att den fungerar och att vi
+#   får ut rätt resultat från programmet när det körs.
 
-=
-y: int = 10
-print()
+# Notera: Du ska alltså INTE ändra på raderna med "print" för att få ut rätt
+#   resultat. Raderna med text är till för att visa om du har gjort rätt.
+
+my_list = 2, 3, 4
+my_second_list = [5, 6, 7, 8]
+new_list = my_list + my_second_list
+
+
+# Nedanstående rader ska INTE ändras på
+
+# type() visar vilken datatyp värdet inom parentesen har. Raden är färdig.
+
+print("På nästa rad ska det stå <class 'list'> när programmet körs:")
+print(type(new_list))
+print("På nästa rad ska det stå [2, 3, 4, 5, 6, 7, 8] när programmet körs:")
+print(new_list)

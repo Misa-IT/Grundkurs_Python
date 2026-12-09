@@ -3,29 +3,23 @@ Läsordning för Lektion 04
 
 Följ filerna i den här ordningen:
 
-1. Exempel04_01_Elif.txt
-   Läs om elif och hur flervalsbeslut fungerar.
+1. Exempel04_01_IF-satser.txt
+   Läs om flödeskontroll, pseudokod, indentering och if-satser.
 
-2. Exempel04_02_Elif.py
-   Läs och kör exemplet med flera elif-grenar.
+   Frivilligt: Flödeskontroll1_if-satser.pdf är en grafisk
+   visualisering av logiken. Den ersätter inte Exempel04_01_IF-satser.txt.
 
-3. Exempel04_03_Hattkanter.py
-   Läs det korta beslutsexemplet med ett färdigt värde.
+2. Exempel04_02_how_many_eggs.py
+   Läs och kör det första exemplet med en if-sats.
 
-4. Exempel04_04_Hattk.py
-   Läs och kör versionen där användaren anger värdet.
+3. Exempel04_03_how_many_eggs_with_input.py
+   Se hur samma beslut kan baseras på användarens textinmatning.
 
-5. Exempel04_05_cafe0.py
-   Läs det tillämpade caféexemplet med variabler, villkor och elif.
+4. Exempel04_04_if_for_paus.py
+   Försök själv lägga till den if-sats som uppgiften ber om.
 
-6. Exempel04_06_Loopar.txt eller Exempel04_06_Loopar-formaterad.md
-   Filerna har samma innehåll i två olika format. Läs en av dem för att
-   lära dig om grundläggande loop-begrepp, nomenklatur och skillnaden
-   mellan while och for.
+5. Exempel04_05_if_for_paus_possible_solution.py
+   Läs lösningsförslaget först när du har försökt själv.
 
-7. Exempel04_07_potatis.txt
-   Läs pseudokoden som stegvis visar varför loopar behövs.
-
-8. Exempel04_08_potatis_pa_tavlan.txt
-   Jämför pseudokoden med konceptuella while- och for-loopar.
-   Filen visar jämförelser med True och False för att göra logiken tydlig.
+6. Exempel04_06_if_for_paus_possible_solution_with_input.py
+   Detta är ett alternativt lösningsförslag som använder input().

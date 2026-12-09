@@ -1,28 +1,9 @@
-# Här skriver vi två olika matematiska funktioner.
-# I ordning så gör de addition respektive multiplikation
-#   av två argument som man anger när man kör funktionen.
+# Ändra koden nedan så att bara det element som innehåller "är" skrivs ut.
+# Skapandet av listan ska INTE ändras på och att skriva in "är"
+#   manuellt i print() är inte rätt.
 
-# Uppgiften är att utöka den här filen så att den hanterar fler räknesätt
-#   eller operatorer.
-# Lägg till minst tre nya funktioner, helst några fler. Max fem nya.
-# Om du inte vet vad du ska välja för räknesätt så är förslagen
-#   subtraktion (dvs. minus), division (dvs. delat med) och exponent (dvs.
-#   upphöjt till)
-
-# Länk till exempel på operatorer (Endast de som är markerade med fet stil
-#   är relevanta för grundkursen:
-# https://misaab-my.sharepoint.com/:w:/g/personal/johan_marmen_misa_se/ESehIlchRdpFoetFBbWIeSwBlFzvQteU7AbABagKyTdFPQ?e=cejb3C
-
-# Lägg även till anrop på dina nya funktioner så som jag gör längst ned i denna fil.
+en_lista: list = ["Det", "här", "är", "en", "lista."]
+# Ovanstående rad ska INTE ändras på
 
 
-def add(int1: int, int2: int) -> None:
-    print(int1 + int2)
-
-
-def multiply(int1: int, int2: int) -> None:
-    print(int1 * int2)
-
-
-add(3, 2)
-multiply(3, 2)
+print('Här ska det stå "är" utan citattecken:', en_lista)

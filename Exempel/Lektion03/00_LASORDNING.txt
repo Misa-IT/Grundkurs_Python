@@ -3,23 +3,11 @@ Läsordning för Lektion 03
 
 Följ filerna i den här ordningen:
 
-1. Exempel03_01_IF-satser.txt
-   Läs om flödeskontroll, pseudokod, indentering och if-satser.
+1. Exempel03_01_input.py
+   Läs och kör exemplet för att se hur input() tar emot text från användaren.
 
-   Frivilligt: Flödeskontroll1_if-satser.pdf är en grafisk
-   visualisering av logiken. Den ersätter inte Exempel03_01_IF-satser.txt.
+2. Exempel03_02_Casting.txt
+   Läs om hur värden omvandlas mellan olika datatyper.
 
-2. Exempel03_02_how_many_eggs.py
-   Läs och kör det första exemplet med en if-sats.
-
-3. Exempel03_03_how_many_eggs_with_input.py
-   Se hur samma beslut kan baseras på användarens textinmatning.
-
-4. Exempel03_04_if_for_paus.py
-   Försök själv lägga till den if-sats som uppgiften ber om.
-
-5. Exempel03_05_if_for_paus_possible_solution.py
-   Läs lösningsförslaget först när du har försökt själv.
-
-6. Exempel03_06_if_for_paus_possible_solution_with_input.py
-   Detta är ett alternativt lösningsförslag som använder input().
+3. Exempel03_03_cast_input.py
+   Läs och kör exemplet som kombinerar input(), omvandling och type().

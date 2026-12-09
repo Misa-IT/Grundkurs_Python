@@ -1,62 +1,28 @@
-# Denna övning finns i två varianter:
-#
-# Övning08_02.py innehåller utförliga instruktioner och förklarar varje steg.
-#
-# Övning08_02_alternativ.py innehåller samma övning med mindre text.
-#
-# NI BEHÖVER BARA GÖRA EN AV DESSA. Välj den variant vars instruktioner
-#   fungerar bäst för dig.
-#
-#
-# Övning 08_02: Använda funktioner från en importerad modul
-#
-# I den här övningen tränar du på att importera en modul och använda
-#   två av modulens funktioner. Du behöver inte kunna någon matematik
-#   utantill. All information som du behöver finns i instruktionerna.
-#
-# Arbeta med ett steg i taget. Kör gärna programmet efter varje steg.
-#
-# STEG 1 — Importera modulen math
-#   Ersätt hela raden med None med en import-rad.
-#   Import-raden ska importera hela modulen math.
-#
-# STEG 2 — Hitta sidans längd
-#   En kvadrat med arean 49 har sidor som är 7 långa,
-#       eftersom 7 * 7 = 49.
-#   Funktionen math.sqrt(49) ger därför resultatet 7.0.
-#   Ersätt None efter "side_length =" med ett anrop till math.sqrt().
-#   Skicka variabeln area till funktionen.
-#
-# STEG 3 — Avrunda ett pris uppåt
-#   Att avrunda uppåt betyder att gå till nästa heltal.
-#   Funktionen math.ceil(19.50) ger därför resultatet 20.
-#   Ersätt None efter "rounded_price =" med ett anrop till math.ceil().
-#   Skicka variabeln price till funktionen.
-#
-# STEG 4 — Kör programmet
-#   Den första utskriften ska innehålla 7.0.
-#   Den andra utskriften ska innehålla 20.
+# Här skriver vi två olika matematiska funktioner.
+# I ordning så gör de addition respektive multiplikation
+#   av två argument som man anger när man kör funktionen.
 
-# Ersätt raden nedan med: import och modulens namn
-None
+# Uppgiften är att utöka den här filen så att den hanterar fler räknesätt
+#   eller operatorer.
+# Lägg till minst tre nya funktioner, helst några fler. Max fem nya.
+# Om du inte vet vad du ska välja för räknesätt så är förslagen
+#   subtraktion (dvs. minus), division (dvs. delat med) och exponent (dvs.
+#   upphöjt till)
+
+# Länk till exempel på operatorer (Endast de som är markerade med fet stil
+#   är relevanta för grundkursen:
+# https://misaab-my.sharepoint.com/:w:/g/personal/johan_marmen_misa_se/ESehIlchRdpFoetFBbWIeSwBlFzvQteU7AbABagKyTdFPQ?e=cejb3C
+
+# Lägg även till anrop på dina nya funktioner så som jag gör längst ned i denna fil.
 
 
-# --- Dessa variabler är givna ---
-area = 49
-price = 19.50
+def add(int1: int, int2: int) -> None:
+    print(int1 + int2)
 
 
-def main():
-    # Ersätt None med rätt funktionsanrop:
-    side_length = None
-
-    # Ersätt None med rätt funktionsanrop:
-    rounded_price = None
-
-    # Skriv ut resultaten (STEG 4):
-    print("En kvadrat med arean", area, "har sidlängden", side_length)
-    print("Priset", price, "avrundat uppåt blir", rounded_price)
+def multiply(int1: int, int2: int) -> None:
+    print(int1 * int2)
 
 
-if __name__ == "__main__":
-    main()
+add(3, 2)
+multiply(3, 2)
