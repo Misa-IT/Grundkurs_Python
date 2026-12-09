@@ -3,13 +3,15 @@ Datatyper
 
 
 Variabler är saker vi sparar i datorns minne.
+T.ex:
+	x = 42
 Datatyper är HUR vi sparar data.
 
 Syntax = Grammatik
 
 
 Typer av Datatyper:
-	- Vissa Datatyper kan bara innehålla en sak, ofta bara en specifik typ av sak.
+	- Vissa Datatyper kan bara innehålla en sak, oftast bara en specifik typ av sak
 		Jag kallar dessa Datatyper för "simpla datatyper".
 	- Samlingsdatatyper, Datatyper som kan innehålla flera saker.
 
@@ -62,4 +64,5 @@ När man skapar samlingsvariabler så kan de vara tomma, t.ex. a = (), men det
 		Vad man måste göra är att skriva a = set(), då blir det ett tomt set.
 
 
-Konkatenering är att slå ihop två saker, t.ex. strängar, genom att lägga dem efter varandra.
+Konkatenering är att slå ihop två saker, t.ex. strängar, genom att lägga dem
+	efter varandra.

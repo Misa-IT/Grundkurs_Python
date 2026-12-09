@@ -1,11 +1,19 @@
-# Koden nedan tar bort en etta ur samlingen, rätta till koden så att
-#   programmet skriver ut [1, 2, 1] när det körs.
-# Notera: Raden med print ska INTE ändras och det ska inte läggas till fler
-#   rader.
+# Lägg till typannoteringar för variablerna.
+# Programmet ska fortfarande skriva ut samma fyra rader.
+# Typannoteringarna konverterar inte värden och kontrolleras inte när programmet körs.
 
+user_name = "Alex"
+age = 25
+temperature = 21.5
+is_ready = True
 
-# Förklara i en kommentar på nästa rad varför dubbletten togs bort:
-#
+print(user_name)
+print(age)
+print(temperature)
+print(is_ready)
 
-my_list = {1, 2, 1}
-print(my_list)
+# Förväntat resultat:
+# Alex
+# 25
+# 21.5
+# True

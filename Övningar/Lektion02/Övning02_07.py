@@ -1,17 +1,11 @@
-# Ändra i de båda print() så att vi får rätt resultat.
+# Koden nedan tar bort en etta ur samlingen, rätta till koden så att
+#   programmet skriver ut [1, 2, 1] när det körs.
+# Notera: Raden med print ska INTE ändras och det ska inte läggas till fler
+#   rader.
 
 
-# Variablerna ska användas i båda print().
-#   Raderna där vi skapar variablerna ska alltså inte ändras och inga nya rader
-#   ska läggas till.
+# Förklara i en kommentar på nästa rad varför dubbletten togs bort:
+#
 
-# Eftersom vi här vill använda oss av samma variabler på olika sätt
-#   så måste vi använda oss av det som vi gick igenom om att
-#   hämta värden som om de vore något annat.
-
-my_first_number = 2
-my_second_number = 3
-my_third_number = "4"
-
-print("Här ska det stå 9:", my_first_number + my_second_number + my_third_number)
-print("Här ska det stå 234:", my_first_number + my_second_number + my_third_number)
+my_list = {1, 2, 1}
+print(my_list)
